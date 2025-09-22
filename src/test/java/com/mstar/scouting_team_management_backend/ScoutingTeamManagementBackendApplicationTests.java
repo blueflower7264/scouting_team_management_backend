@@ -1,0 +1,13 @@
+package com.mstar.scouting_team_management_backend;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ScoutingTeamManagementBackendApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
